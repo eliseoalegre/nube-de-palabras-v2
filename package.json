@@ -1,0 +1,16 @@
+{
+  "name": "nube-de-palabras-v2",
+  "version": "2.0.0",
+  "description": "App interactiva de nube de palabras para clases - v2 con sesiones múltiples",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}

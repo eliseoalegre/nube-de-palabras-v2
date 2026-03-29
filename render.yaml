@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: nube-de-palabras-v2
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
